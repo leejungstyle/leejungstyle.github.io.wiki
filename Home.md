@@ -1,1 +1,1 @@
-Welcome to the wave2 wiki!
+leejungstyle.github.io
